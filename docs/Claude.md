@@ -1,5 +1,6 @@
-Rules
+## Rules
 
-Eslint
+## Eslint
 
-Best practices 
+## Best practices 
+Mobile first layout
